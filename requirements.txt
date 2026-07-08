@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+scipy
+networkx
+joblib
+tqdm
+jupyter
+pyyaml
+graphviz
+python-louvain

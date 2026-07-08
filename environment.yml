@@ -1,0 +1,19 @@
+name: taxverif
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy
+      - pandas
+      - scikit-learn
+      - matplotlib
+      - scipy
+      - networkx
+      - joblib
+      - tqdm
+      - jupyter
+      - pyyaml
+      - graphviz
+      - python-louvain
