@@ -1,0 +1,10 @@
+
+We evaluated the proposed framework on two groups of COBOL programs. 
+The first group consists of 100 synthetic COBOL tax programs generated with explicit ground-truth invariants. 
+These programs include progressive tax thresholds, deduction caps, and arithmetic tax computation formulas. 
+The second group consists of 50 public COBOL programs collected from open-source repositories and filtered by finance-related keywords such as TAX, INCOME, PAYROLL, RATE, INTEREST, and AMOUNT.
+
+For each program, the invariant extraction stage produced candidate formal constraints over program variables. 
+The translation stage then generated Java-like code with assertion guards corresponding to the extracted invariants. 
+To evaluate semantic error detection, we injected controlled mutations into the translated code, including threshold changes, rate changes, deduction cap changes, and tax formula modifications. 
+The verification stage checked whether the assertions were violated over a bounded input domain.

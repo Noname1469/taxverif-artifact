@@ -1,0 +1,5 @@
+
+Across repeated runs, the best trainable model was GradientBoosting, reaching a mean F1 score of 1.0000 and a mean ROC-AUC of 1.0000. 
+Compared with naive transpilation and static checks, the trained detector achieved substantially stronger semantic-error recognition. 
+The feature-importance analysis shows that rate shifts, deduction-cap deviations, allowance changes, and tax-formula corruption are the strongest predictors of semantic drift. 
+The results support the central hypothesis of TaxVerif: reliable migration of legacy tax logic requires invariant-guided semantic validation rather than syntax-preserving translation alone.

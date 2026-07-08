@@ -1,0 +1,5 @@
+
+The strongest highlighted configuration was HistGradientBoosting in the real_unseen_programs setting, with mean F1 = 0.9805 and mean ROC-AUC = 0.9973. 
+The most informative results are the held-out mutation cases, where the model must recognize deviations without seeing the corresponding mutation operator during training. 
+These results are more conservative than the earlier synthetic parameter-based experiment because the model relies only on lexical, syntactic, and approximate graph features extracted from real COBOL code. 
+This setting better reflects the intended deployment scenario, where the verifier must identify suspicious translated code patterns in unseen legacy programs rather than exploiting known mutation templates.

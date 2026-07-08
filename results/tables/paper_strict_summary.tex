@@ -1,0 +1,14 @@
+\begin{tabular}{llrrrrrrrrrrrrr}
+\toprule
+setting & model & runs & accuracy_mean & accuracy_std & precision_mean & precision_std & recall_mean & recall_std & f1_mean & f1_std & roc_auc_mean & roc_auc_std & fp_mean & fn_mean \\
+\midrule
+unseen_programs & HistGradientBoosting & 3000 & 1.000000 & 0.000000 & 1.000000 & 0.000000 & 1.000000 & 0.000000 & 1.000000 & 0.000000 & 1.000000 & 0.000000 & 0.000000 & 0.000000 \\
+unseen_programs & LogisticRegression & 3000 & 0.776900 & 0.004200 & 0.978500 & 0.002000 & 0.751200 & 0.005800 & 0.849900 & 0.003600 & 0.866800 & 0.003700 & 145.676700 & 2196.757300 \\
+unseen_programs & MLP & 3000 & 0.985400 & 0.001300 & 0.992000 & 0.003500 & 0.990700 & 0.003100 & 0.991300 & 0.000800 & 0.999100 & 0.000200 & 71.097700 & 82.452700 \\
+unseen_programs & RandomForest & 3000 & 0.999500 & 0.000300 & 1.000000 & 0.000000 & 0.999400 & 0.000300 & 0.999700 & 0.000200 & 1.000000 & 0.000000 & 0.000000 & 4.870300 \\
+unseen_programs_and_mutation & HistGradientBoosting & 858 & 0.527700 & 0.081300 & 0.482600 & 0.097500 & 0.911700 & 0.089700 & 0.624500 & 0.085300 & 0.569600 & 0.072500 & 322.670200 & 31.575800 \\
+unseen_programs_and_mutation & LogisticRegression & 858 & 0.470100 & 0.036900 & 0.451700 & 0.100100 & 0.743700 & 0.257000 & 0.533200 & 0.074500 & 0.630500 & 0.112100 & 304.216800 & 93.226100 \\
+unseen_programs_and_mutation & MLP & 858 & 0.491300 & 0.033100 & 0.421900 & 0.124600 & 0.478800 & 0.121200 & 0.442300 & 0.113000 & 0.459500 & 0.067600 & 212.220300 & 169.270400 \\
+unseen_programs_and_mutation & RandomForest & 858 & 0.542300 & 0.096600 & 0.493700 & 0.103500 & 0.898100 & 0.091600 & 0.629700 & 0.089600 & 0.621500 & 0.134100 & 307.628200 & 35.678300 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,7 @@
+{
+  "num_total_programs": 150,
+  "num_synthetic": 100,
+  "num_public_real": 50,
+  "num_raw_cobol_files": 468,
+  "num_readable_cobol_files": 316
+}

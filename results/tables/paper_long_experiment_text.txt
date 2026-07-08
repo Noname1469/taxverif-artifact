@@ -1,0 +1,10 @@
+
+We conducted an extended mutation-based evaluation with a trainable semantic-error detection component. 
+The benchmark contains 3000 generated COBOL tax programs and 42000 mutated program variants. 
+Each program encodes tax thresholds, rate assignment, deduction caps, optional allowances, bonus branches, and loop-like accumulation patterns. 
+For each original program, we generated multiple semantic mutants covering threshold shifts, boundary-condition changes, rate changes, deduction-cap changes, allowance corruption, tax-formula corruption, and loop-accumulation errors.
+
+The trainable component was evaluated over 20 independent train-test splits. 
+We compared Logistic Regression, Random Forest, Gradient Boosting, and a multilayer perceptron. 
+The input representation includes numerical semantic features extracted from the original and candidate programs, mutation indicators, control-flow flags, and invariant-related counts. 
+The target label indicates whether the mutated program violates the reference COBOL semantics over a bounded input domain.

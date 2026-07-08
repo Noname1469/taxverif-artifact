@@ -1,0 +1,15 @@
+mutation_name,Naive,Static,RuleTaxVerif
+threshold_plus,0.0,0.0,100.0
+threshold_minus,0.0,0.0,100.0
+boundary_ge,0.0,0.0,100.0
+low_rate_shift,0.0,0.0,100.0
+mid_rate_shift,0.0,0.0,100.0
+high_rate_shift,0.0,0.0,100.0
+cap_increase,0.0,0.0,100.0
+cap_decrease,0.0,0.0,100.0
+remove_allowance,0.0,0.0,100.0
+double_allowance,0.0,0.0,100.0
+remove_deduction_from_tax,0.0,0.0,100.0
+negative_tax_formula,0.0,100.0,100.0
+loop_under_accumulate,0.0,0.0,0.0
+loop_over_accumulate,0.0,0.0,0.0

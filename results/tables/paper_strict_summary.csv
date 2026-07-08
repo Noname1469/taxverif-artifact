@@ -1,0 +1,9 @@
+setting,model,runs,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std,roc_auc_mean,roc_auc_std,fp_mean,fn_mean
+unseen_programs,HistGradientBoosting,3000,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0
+unseen_programs,LogisticRegression,3000,0.7769,0.0042,0.9785,0.002,0.7512,0.0058,0.8499,0.0036,0.8668,0.0037,145.6767,2196.7573
+unseen_programs,MLP,3000,0.9854,0.0013,0.992,0.0035,0.9907,0.0031,0.9913,0.0008,0.9991,0.0002,71.0977,82.4527
+unseen_programs,RandomForest,3000,0.9995,0.0003,1.0,0.0,0.9994,0.0003,0.9997,0.0002,1.0,0.0,0.0,4.8703
+unseen_programs_and_mutation,HistGradientBoosting,858,0.5277,0.0813,0.4826,0.0975,0.9117,0.0897,0.6245,0.0853,0.5696,0.0725,322.6702,31.5758
+unseen_programs_and_mutation,LogisticRegression,858,0.4701,0.0369,0.4517,0.1001,0.7437,0.257,0.5332,0.0745,0.6305,0.1121,304.2168,93.2261
+unseen_programs_and_mutation,MLP,858,0.4913,0.0331,0.4219,0.1246,0.4788,0.1212,0.4423,0.113,0.4595,0.0676,212.2203,169.2704
+unseen_programs_and_mutation,RandomForest,858,0.5423,0.0966,0.4937,0.1035,0.8981,0.0916,0.6297,0.0896,0.6215,0.1341,307.6282,35.6783

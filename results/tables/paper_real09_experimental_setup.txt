@@ -1,0 +1,7 @@
+
+We performed an additional strict experiment based on real open-source COBOL programs. 
+The benchmark contains 278 real COBOL programs and 2984 generated program variants. 
+Unlike the controlled synthetic benchmark, this experiment does not use mutation labels, semantic-distance features, or hand-coded reference-candidate numerical deltas as model inputs. 
+Instead, each classifier receives lexical TF-IDF features extracted from COBOL text, structural syntax counts, and lightweight graph-style control-flow metrics derived from IF, EVALUATE, PERFORM, UNTIL, GO TO, CALL, and arithmetic statements. 
+The generated variants include 1724 semantic mutations and 1260 neutral or formatting-preserving mutations. 
+Training and testing are separated by program identifiers, and a stricter setting additionally holds out an entire mutation type during training.

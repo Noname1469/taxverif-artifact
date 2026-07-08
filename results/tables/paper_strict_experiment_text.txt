@@ -1,0 +1,6 @@
+
+We additionally evaluated the trainable component under a strict generalization protocol. 
+Unlike the random mutation-level split, this experiment separates training and testing by program identifiers, so that all mutants of a held-out program are excluded from training. 
+We also remove mutation one-hot indicators and semantic-distance features from the model input to prevent leakage. 
+The experiment was repeated for 3000 independent randomized splits. 
+Two settings were evaluated: generalization to unseen programs and generalization to unseen programs with a held-out mutation type.

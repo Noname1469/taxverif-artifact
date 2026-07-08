@@ -1,0 +1,4 @@
+
+Under the strict protocol, the best configuration was HistGradientBoosting in the unseen_programs setting, reaching mean F1 = 1.0000 and mean ROC-AUC = 1.0000 across repeated runs. 
+These results are more conservative than the earlier controlled benchmark because the model cannot rely on mutation labels or repeated mutants from the same source program. 
+The held-out mutation experiment further evaluates whether the detector learns semantic regularities rather than memorizing operator-specific artifacts.

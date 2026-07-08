@@ -1,0 +1,5 @@
+Method,Accuracy,Precision,Recall,F1,Automation
+Naive,0.1589,0.0,0.0,0.0,0.5
+Static,0.2303,1.0,0.0849,0.1566,0.7
+Trained,1.0,1.0,1.0,1.0,0.85
+TaxVerif,0.8571,1.0,0.8301999999999999,0.9072,0.9
